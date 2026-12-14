@@ -2,7 +2,7 @@
 
 **Initial Draft Edition**, v1.00, 2024-10-08
 
-Rick Brannan, rick.brannan@biblionexus.org, and Jessica Parks, jessica.parks@biblionexus.org
+Rick Brannan (rbrannan@gloo.us) and Jessica Parks
 
 ## Context
 
