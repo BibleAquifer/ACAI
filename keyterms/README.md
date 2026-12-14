@@ -2,7 +2,7 @@
 
 **Initial Edition**, v1.00, 2025-07-23
 
-Rick Brannan, rickb@missionmutual.org, and Jessica Parks, jessicap@missionmutual.org
+Rick Brannan (rbrannan@gloo.us) and Jessica Parks
 
 ## Context
 
